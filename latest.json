@@ -1,9 +1,9 @@
 {
   "version": "1.0.1",
   "published_at": "2026-12-28",
-  "notes": "Added privacy-first anonymous analytics (TelemetryDeck, opt-out in Settings) and updated Privacy Policy.",
+  "notes": "Signed with Developer ID Application, Hardened Runtime, and Apple Notarized (v1.0.1). Includes privacy-first TelemetryDeck analytics (opt-out in Settings) and silent background auto-updates.",
   "download_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.1/Daily-Net-Monitor-1.0.1-arm64.zip",
   "dmg_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.1/Daily-Net-Monitor-1.0.1-arm64.dmg",
-  "sha256": "c246c55a5aafb82f5426b4711bd8091a79473299fc9a2c09cdacbd162950e2d9",
+  "sha256": "7e1c7fcf18ba33eac2404034b1d88a920a56d7274d48f6fb5cd6c77b7fd633d4",
   "release_page": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/tag/v1.0.1"
 }
