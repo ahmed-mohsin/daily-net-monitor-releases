@@ -6,7 +6,7 @@
 
   <p>
     <a href="https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/latest">
-      <img src="https://img.shields.io/badge/Download-v1.0.2%20Apple%20Notarized-0071E3?style=for-the-badge&logo=apple&logoColor=white" alt="Download Latest Release" />
+      <img src="https://img.shields.io/badge/Download-v1.0.3%20Apple%20Notarized-0071E3?style=for-the-badge&logo=apple&logoColor=white" alt="Download Latest Release" />
     </a>
     <a href="FEATURES.md">
       <img src="https://img.shields.io/badge/Explore-Full%20Features-10B981?style=for-the-badge" alt="Full Features" />
@@ -141,7 +141,7 @@ Set your daily GB target with color-coded progress and automatic 80% / 95% warni
 
 ## Download & Install
 
-1. Download the latest **`Daily-Net-Monitor-1.0.2-arm64.dmg`** from the [Releases page](https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/latest).
+1. Download the latest **`Daily-Net-Monitor-1.0.3-arm64.dmg`** from the [Releases page](https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/latest).
 2. Open the `.dmg` and drag **Daily Net Monitor.app** into **Applications**.
 3. Launch **Daily Net Monitor** and complete the quick 5-slide onboarding tour.
 
