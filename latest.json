@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "published_at": "2026-12-28",
-  "notes": "Daily Net Monitor v1.0.0 release for macOS (Apple Silicon).",
-  "download_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.0/Daily-Net-Monitor-1.0.0-arm64.zip",
-  "dmg_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.0/Daily-Net-Monitor-1.0.0-arm64.dmg",
-  "sha256": "60bf6743eedaa334bfbe89dcaae50cce0d1d0ddf66434bd4575d3ea82c2a3944",
-  "release_page": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/tag/v1.0.0"
+  "notes": "Added privacy-first anonymous analytics (TelemetryDeck, opt-out in Settings) and updated Privacy Policy.",
+  "download_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.1/Daily-Net-Monitor-1.0.1-arm64.zip",
+  "dmg_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.1/Daily-Net-Monitor-1.0.1-arm64.dmg",
+  "sha256": "c246c55a5aafb82f5426b4711bd8091a79473299fc9a2c09cdacbd162950e2d9",
+  "release_page": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/tag/v1.0.1"
 }

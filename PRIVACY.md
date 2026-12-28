@@ -16,14 +16,19 @@ Daily Net Monitor is designed to keep your network data private and strictly on 
 
 ## Network Requests
 
-- **Automatic Update Checks (when enabled):** The app periodically fetches `latest.json` from this public GitHub releases repository to check if a newer version is available. No personal data, usage metrics, or device identifiers are sent.
+- **Automatic Update Checks (when enabled):** The app periodically fetches `latest.json` from the public GitHub releases repository to check if a newer version is available. No personal data, usage metrics, or device identifiers are sent.
+- **Anonymous Usage Analytics (TelemetryDeck — Opt-out in Settings):** When enabled, the app sends at most **1 anonymous signal per day** (`TelemetryDeck.Session.started`) containing only:
+  - A salted **SHA-256 hash** of a randomly generated local install ID
+  - App version, macOS version, and CPU architecture
+  - Selected UI language, theme, and whether MCP is connected
+  - Country inferred server-side without storing your IP address
+  - **Never collected:** IP addresses, Wi-Fi SSIDs, browsed domains, app lists, or bandwidth/usage totals. You can disable this anytime under **Settings → General → Share anonymous usage stats**.
 - **Speed Test (user-initiated):** Runs the built-in macOS `networkQuality` tool when you start a test.
 - **Live Browser Connections GeoIP:** Resolves remote server country codes/providers only when you inspect active connections.
-- **No Telemetry or Analytics:** Daily Net Monitor contains zero third-party analytics, ads, crash trackers, or cloud syncing.
 
 ## Data Control
 
-You can export a backup or delete your local database (`~/Library/Application Support/DailyNetMonitor/`) and Keychain item at any time.
+You can export a backup, disable anonymous analytics, or delete your local database (`~/Library/Application Support/DailyNetMonitor/`) and Keychain item at any time.
 
 ## Contact
 
