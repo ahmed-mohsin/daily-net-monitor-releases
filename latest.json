@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "published_at": "2026-12-28",
-  "notes": "Signed with Developer ID Application, Hardened Runtime, and Apple Notarized (v1.0.1). Includes privacy-first TelemetryDeck analytics (opt-out in Settings) and silent background auto-updates.",
-  "download_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.1/Daily-Net-Monitor-1.0.1-arm64.zip",
-  "dmg_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.1/Daily-Net-Monitor-1.0.1-arm64.dmg",
-  "sha256": "7e1c7fcf18ba33eac2404034b1d88a920a56d7274d48f6fb5cd6c77b7fd633d4",
-  "release_page": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/tag/v1.0.1"
+  "notes": "Fixed macOS Dock icon so Daily Net Monitor displays its custom icon instead of the default framework icon.",
+  "download_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.2/Daily-Net-Monitor-1.0.2-arm64.zip",
+  "dmg_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.2/Daily-Net-Monitor-1.0.2-arm64.dmg",
+  "sha256": "05ce9b82f4586e2b7dda3f54188bd04c8995d8854a9d3165181cb032a1128f46",
+  "release_page": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/tag/v1.0.2"
 }
