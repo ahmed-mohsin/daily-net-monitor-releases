@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "published_at": "2026-12-28",
+  "notes": "Daily Net Monitor v1.0.0 release for macOS (Apple Silicon).",
+  "download_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.0/Daily-Net-Monitor-1.0.0-arm64.zip",
+  "dmg_url": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/download/v1.0.0/Daily-Net-Monitor-1.0.0-arm64.dmg",
+  "sha256": "60bf6743eedaa334bfbe89dcaae50cce0d1d0ddf66434bd4575d3ea82c2a3944",
+  "release_page": "https://github.com/ahmed-mohsin/daily-net-monitor-releases/releases/tag/v1.0.0"
+}
