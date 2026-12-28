@@ -14,12 +14,30 @@
   </p>
 
   <p>
+    <img src="https://img.shields.io/badge/Built%20with-Native%20Rust-DEA584?style=flat-square&logo=rust&logoColor=white" alt="Built with Rust" />
+    <img src="https://img.shields.io/badge/Size-~7%20MB%20DMG-6366F1?style=flat-square" alt="7 MB DMG" />
+    <img src="https://img.shields.io/badge/RAM-~40%20MB-0EA5E9?style=flat-square" alt="40 MB RAM" />
+    <img src="https://img.shields.io/badge/Security-AES--256--GCM%20%2B%20Apple%20Notarized-10B981?style=flat-square" alt="AES-256-GCM and Apple Notarized" />
+  </p>
+
+  <p>
     <img src="assets/screenshots/01-menubar-live.png" alt="Daily Net Monitor live macOS menu bar sparkline and speed counter" />
   </p>
   <p>
     <img src="assets/screenshots/02-overview-hero.png" width="760" alt="Daily Net Monitor Overview showing live speeds, daily limit, and monthly quota" />
   </p>
 </div>
+
+---
+
+## Built in Native Rust — Tiny, Fast &amp; Secure
+
+| | Why it matters |
+| :--- | :--- |
+| **Pure Native Rust** | Zero Electron, zero Chromium bloat — compiled natively for Apple Silicon (`opt-level = "s"`, thin LTO, stripped symbols). |
+| **Tiny Footprint** | Only **7.0 MB `.dmg`** (`6.5 MB .zip`) download and **~40 MB RAM** while open — stays even lighter in the menu bar when the window is closed. |
+| **Encrypted &amp; Private** | Local SQLite (`WAL`) database encrypted with **AES-256-GCM** + **HMAC-SHA256** blind indexes, owner-only `0600` file permissions, and master key stored exclusively in **macOS Keychain**. |
+| **Apple Notarized &amp; Verified** | Signed with **Developer ID Application** + **Hardened Runtime** + **Apple Notarization**. Silent updates verify **SHA-256** and **`codesign --verify --deep --strict`** before installing. |
 
 ---
 
@@ -92,6 +110,31 @@ Explore daily, weekly, monthly, and custom date ranges, run native macOS `networ
 
 <p align="center">
   <img src="assets/screenshots/12-smart-alerts.png" width="720" alt="Smart alerts thresholds and sound settings" />
+</p>
+
+---
+
+## 5. Multi-Language, Custom Themes &amp; Daily Limits
+
+### 15 Built-in Languages
+Switch live with zero restart between English, العربية, Deutsch, Français, Español, Português, Italiano, Nederlands, Svenska, Norsk Bokmål, Dansk, 日本語, 中文, 한국어, and Tiếng Việt.
+
+<p align="center">
+  <img src="assets/screenshots/13-language-15.png" width="720" alt="Language selector supporting 15 built-in languages" />
+</p>
+
+### 3 Native macOS Themes
+Pick your favorite look instantly: **Glass** (native macOS vibrancy), **Neon** (high-contrast dark), or **Neumorphism**.
+
+<p align="center">
+  <img src="assets/screenshots/14-themes-3.png" width="720" alt="Theme switcher with Glass, Neon, and Neumorphism" />
+</p>
+
+### Custom Daily Bandwidth Limit
+Set your daily GB target with color-coded progress and automatic 80% / 95% warnings — alongside independent per-Wi-Fi monthly quotas.
+
+<p align="center">
+  <img src="assets/screenshots/15-daily-limit.png" width="720" alt="Custom daily bandwidth limit setting" />
 </p>
 
 ---
